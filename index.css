@@ -1,0 +1,57 @@
+.Header{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 100px;
+    font-weight: bold;
+    color:khaki;
+    text-align: center;
+    border-radius: 10px;
+    background-color:#deb887;
+    margin-top:5px ;
+    margin-bottom: 5px;
+    background-image: url("https://s3.amazonaws.com/codecademy-content/courses/freelance-1/unit-2/pattern.jpeg");
+}
+/* Style the Brushes item */
+.Brushes {
+    font-size: 32px;
+    font-weight: bold;
+    color:white; 
+    background-color: mediumspringgreen; 
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.Hacksaw{
+    font-family: helvetica;
+    font-weight: bold;
+    color:blue
+}
+.price{
+    font-family: Helvetica;
+    font-weight: bold;
+    color: blue;
+}
+.frames{
+    background-color: lightcoral;
+    font-size: 32px;
+    font-weight: bold;
+    color:white; 
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+body {
+    border: 2px solid red;
+    padding: 20px;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+.paint{
+    font-size: 32px;
+    font-weight: bold;
+    color:white; 
+    background-color: skyblue; 
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
